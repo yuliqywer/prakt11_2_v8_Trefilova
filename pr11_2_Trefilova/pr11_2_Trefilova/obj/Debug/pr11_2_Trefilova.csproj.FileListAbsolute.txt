@@ -1,0 +1,20 @@
+C:\Users\305-10\Desktop\Трефилова ПР-21\pr11_2_Trefilova\bin\Debug\pr11_2_Trefilova.exe.config
+C:\Users\305-10\Desktop\Трефилова ПР-21\pr11_2_Trefilova\bin\Debug\pr11_2_Trefilova.exe
+C:\Users\305-10\Desktop\Трефилова ПР-21\pr11_2_Trefilova\bin\Debug\pr11_2_Trefilova.pdb
+C:\Users\305-10\Desktop\Трефилова ПР-21\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.csproj.AssemblyReference.cache
+C:\Users\305-10\Desktop\Трефилова ПР-21\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.Form1.resources
+C:\Users\305-10\Desktop\Трефилова ПР-21\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.Properties.Resources.resources
+C:\Users\305-10\Desktop\Трефилова ПР-21\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.csproj.GenerateResource.cache
+C:\Users\305-10\Desktop\Трефилова ПР-21\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.csproj.CoreCompileInputs.cache
+C:\Users\305-10\Desktop\Трефилова ПР-21\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.exe
+C:\Users\305-10\Desktop\Трефилова ПР-21\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.pdb
+C:\Users\Пользователь\Desktop\pr11_2_Trefilova\pr11_2_Trefilova\bin\Debug\pr11_2_Trefilova.exe.config
+C:\Users\Пользователь\Desktop\pr11_2_Trefilova\pr11_2_Trefilova\bin\Debug\pr11_2_Trefilova.exe
+C:\Users\Пользователь\Desktop\pr11_2_Trefilova\pr11_2_Trefilova\bin\Debug\pr11_2_Trefilova.pdb
+C:\Users\Пользователь\Desktop\pr11_2_Trefilova\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Desktop\pr11_2_Trefilova\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.Form1.resources
+C:\Users\Пользователь\Desktop\pr11_2_Trefilova\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.Properties.Resources.resources
+C:\Users\Пользователь\Desktop\pr11_2_Trefilova\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.csproj.GenerateResource.cache
+C:\Users\Пользователь\Desktop\pr11_2_Trefilova\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\pr11_2_Trefilova\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.exe
+C:\Users\Пользователь\Desktop\pr11_2_Trefilova\pr11_2_Trefilova\obj\Debug\pr11_2_Trefilova.pdb
